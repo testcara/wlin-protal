@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: konflux
+  description: Konflux engineering organization
+spec:
+  type: organization
+  profile:
+    displayName: Konflux
+  children:
+    - group:default/konflux-ui
+    - group:default/konflux-release

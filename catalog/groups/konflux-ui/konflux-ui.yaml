@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: konflux-ui
+  description: Konflux UI engineering team
+spec:
+  type: team
+  profile:
+    displayName: Konflux UI Team
+  parent: group:default/konflux
+  children: []
+

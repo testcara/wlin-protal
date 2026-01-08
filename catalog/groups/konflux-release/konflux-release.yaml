@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: konflux-release
+  description: Konflux release and CI/CD engineering team
+spec:
+  type: team
+  profile:
+    displayName: Konflux Release Team
+  parent: group:default/konflux
+  children: []
+

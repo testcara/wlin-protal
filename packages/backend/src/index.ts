@@ -8,9 +8,13 @@
 
 import { createBackend } from '@backstage/backend-defaults';
 
+import { jiraIssuesBackendPlugin } from '@testcara/plugin-jira-issues-backend';
+
+
 const backend = createBackend();
 
 backend.add(import('@backstage/plugin-app-backend'));
+backend.add(import('@backstage/plugin-auth-backend-module-github-provider'));
 backend.add(import('@backstage/plugin-proxy-backend'));
 
 // scaffolder plugin
@@ -62,5 +66,8 @@ backend.add(import('@backstage/plugin-kubernetes-backend'));
 // notifications and signals plugins
 backend.add(import('@backstage/plugin-notifications-backend'));
 backend.add(import('@backstage/plugin-signals-backend'));
+
+// Jira Issues plugin
+backend.add(jiraIssuesBackendPlugin);
 
 backend.start();

@@ -54,3 +54,7 @@ e2e-test-report/
 
 # Cache
 .cache/
+
+# Local development plugins (installed from GitHub)
+plugins/jira-issues/
+plugins/jira-issues-backend/
